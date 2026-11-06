@@ -133,7 +133,7 @@ A 140 paraules per minut, 5 minuts són unes 700 paraules. Cal deixar marge per 
 \usepackage{booktabs}
 \usepackage{pgfplots}
 \usepackage{biblatex}
-\addbibresource{references.bib}
+\addbibresource{references-camaguey.bib}
 
 \usetheme{Boadilla}
 \setbeamertemplate{navigation symbols}{}

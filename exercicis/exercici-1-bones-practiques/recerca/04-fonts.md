@@ -170,7 +170,7 @@ Per a cada dada que aparegui al vídeo o a les diapositives:
 
 - Al guió: noms d’institucions i anys, sense llegir URLs.
 - A les diapositives: `Font: ...` a peu de pàgina.
-- A la bibliografia: `references.bib` amb `biblatex` (estil autor-data).
+- A la bibliografia: `references-camaguey.bib` amb `biblatex` (estil autor-data). El fitxer `references.bib` de l'arrel és per a la recerca sobre visitants i Venècia, no per a aquest exercici.
 - No citar una pàgina o un literal que no s’hagi comprovat.
 - Si la font és una guia o un informe, indicar fitxa i pàgina.
 

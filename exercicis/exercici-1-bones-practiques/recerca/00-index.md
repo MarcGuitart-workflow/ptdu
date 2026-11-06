@@ -24,7 +24,9 @@ El dossier té la recerca tancada i el guió específic redactat. La presentaci�
 | `04-fonts.md` | Registre de fonts, jerarquia i protocol de verificació. |
 | `05-guio-i-presentacio.md` | Estructura del guió, plantilla en castellà, disseny de diapositives i LaTeX. |
 | `06-produccio-calendari-checklist.md` | Producció del vídeo, calendari, checklist i riscos. |
+| `07-revisio-guio.md` | Revisió editorial i factual del guió. |
 | `criteris.csv` | Matriu de puntuació en format full de càlcul. |
+| `references-camaguey.bib` | Bibliografia específica del cas (UNESCO, Torrens, Perera, SEGITTUR, ETC/OMT). |
 
 ## Convencions de verificació
 

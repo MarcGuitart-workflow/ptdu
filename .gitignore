@@ -1,0 +1,53 @@
+# ---------------------------------------------------------------------
+# .gitignore — PTDU
+# Exclou artefactes generats, entregues de vídeo i fitxers del sistema.
+# Els PDF de materials NO s'ignoren per defecte: són material de consulta.
+# ---------------------------------------------------------------------
+
+# --- LaTeX / Biber ---
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.nav
+*.snm
+*.vrb
+*.xdv
+
+# --- Entregues i mitjans ---
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.wav
+*.m4a
+
+# --- Sistema i editors ---
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.vscode/
+.idea/
+
+# --- Python i entorns virtuals ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# --- Temporals ---
+*.tmp
+*.bak
+
+# --- Opcional: no versionar els PDF de lectures ---
+# Descomenta si es decideix que els PDF no formin part del repositori.
+# materials/*.pdf
