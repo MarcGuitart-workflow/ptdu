@@ -8,7 +8,7 @@ No és un projecte de programari: és un espai de documentació acadèmica. L'en
 
 ```
 .
-├── materials/                  Lectures, apunts i informes (PDF)
+├── materials/                  Lectures, apunts, informes i notes de recerca (PDF i Markdown)
 ├── sessions/                   Reserva per a notes de sessió (buida)
 ├── exercicis/
 │   ├── exercici-1-bones-practiques/
@@ -26,7 +26,7 @@ No és un projecte de programari: és un espai de documentació acadèmica. L'en
 |---|---|---|
 | **Exercici 1 — Camagüey** | Dossier de recerca tancat | Guió de 655 paraules; presentació Beamer al repositori `ptdu.presentacio`; el vídeo no és aquí. Termini: 4/11/2026, 15:00. |
 | **Exercici 2** | Pendent | La carpeta només conté `.gitkeep`. |
-| **Recerca Venècia / visitants** | En curs | Nota conceptual, `references.bib` i export de Scopus. Material encara no versionat. |
+| **Recerca Venècia / visitants** | En curs | Nota conceptual, `references.bib`, export de Scopus, auditoria a `materials/venecia-auditoria-referencies.md` i comentari en PDF a `materials/venecia-actuacions-overtourism.pdf`. Material encara no versionat. |
 | **Sessions** | Pendent | La carpeta només conté `.gitkeep`. |
 
 ## Exercici 1: Camagüey

@@ -1,0 +1,259 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-tabla]{babel}
+\usepackage{lmodern}
+\usepackage[margin=2cm]{geometry}
+\usepackage{pdflscape}
+\usepackage{longtable}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{ragged2e}
+\usepackage{xcolor}
+\usepackage{colortbl}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\usepackage{helvet}
+
+\renewcommand{\familydefault}{\sfdefault}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+
+\definecolor{headerblue}{HTML}{1F4E79}
+\definecolor{phaseblue}{HTML}{D9E2F3}
+\definecolor{lightblue}{HTML}{EAF1F8}
+\definecolor{darkgray}{HTML}{404040}
+
+\titleformat{\section}{\large\bfseries\color{headerblue}}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\normalsize\bfseries\color{headerblue}}{\thesubsection}{0.5em}{}
+
+\newcommand{\phase}[1]{\rowcolor{phaseblue}\multicolumn{6}{@{}l}{\textbf{#1}}\\}
+
+\begin{document}
+
+\begin{center}
+  {\LARGE\bfseries\color{headerblue} Venecia y el overtourism}\\[3pt]
+  {\Large Actuaciones, debates y límites (2014-2026)}\\[6pt]
+  {\normalsize Comentario elaborado a partir del repositorio PTDU y del export de Scopus}\\[2pt]
+  {\small 6 de noviembre de 2026}
+\end{center}
+
+\vspace{2mm}
+
+\section*{Tesis}
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+  \item Venecia es un \textbf{laboratorio de gestión del overtourism}, no un modelo resuelto.
+  \item Las medidas más visibles actúan sobre \textbf{segmentos concretos} (cruceros, excursionistas) y responden, en buena parte, a presión externa (UNESCO).
+  \item El problema estructural es la \textbf{vivienda} y la pérdida de residentes; la gobernanza es multinivel.
+  \item El debate se ha desplazado de «cuántos turistas» a «qué tipo de ciudad queremos» (Salerno, 2026).
+\end{itemize}
+
+\section*{Datos de contexto}
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+  \item Venecia recibe alrededor de \textbf{28 millones de visitantes al año}; solo unos 5 millones pernoctan y generan casi 12 millones de pernoctaciones (Bertocchi \& Camatti, 2022).
+  \item Las plazas de alojamiento pasaron de \textbf{8.249 a 49.260} entre 2008 y 2019, un incremento del \textbf{497\,\%} (Bertocchi \& Visentin, 2019).
+  \item La literatura clásica ya describió un \textbf{círculo vicioso} de pérdida de calidad y expulsión de residentes (Russo, 2002).
+\end{itemize}
+
+\section*{Nota metodológica}
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+  \item El CSV de Scopus contiene \textbf{265 registros} (2015-2027) y es una bibliografía académica, no un registro oficial de medidas.
+  \item La columna \texttt{Year} indica el año de publicación, no necesariamente el año de la actuación.
+  \item No hay ningún registro de \textbf{2014}: la primera fecha documentada en el CSV es 2015. La ventana de comentario empieza, por tanto, en 2014 como marco, pero las primeras actuaciones documentadas son de 2016.
+  \item La fecha de entrada en vigor del \textit{access fee} (2024) no consta en el CSV; se indica como contexto y se marca en la tabla.
+  \item Fuentes locales utilizadas: export de Scopus, \textit{Overtourism, malestar social y turismofobia} (Milano, 2018), \textit{Tema 1. Introducción. Conceptos. Modelos} (PTDU, 2026) y \textit{Literatura del Caso de Venecia}.
+\end{itemize}
+
+
+
+\section*{Actores y escalas de gobierno}
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+  \item \textbf{Ciudad de Venecia:} movilidad, \textit{access fee}, vivienda, espacio público y gestión del centro histórico.
+  \item \textbf{Región y Estado:} puertos, aeropuertos, carreteras, ferrocarriles y la prohibición de grandes cruceros.
+  \item \textbf{UNESCO y UE:} seguimiento del patrimonio, Lista en Peligro y marco regulatorio europeo.
+  \item \textbf{Movimientos sociales y residentes:} No Grandi Navi, Gruppo 25 Aprile, colectivos de vivienda y entidades como Venezia Autentica.
+\end{itemize}
+
+\section*{Preguntas guía}
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+  \item ¿Qué medidas actúan sobre el volumen total y cuáles solo sobre segmentos concretos?
+  \item ¿Quién tiene competencias y en qué escala: ciudad, región, Estado, UNESCO o UE?
+  \item ¿Qué evidencia hay de eficacia y qué cuestiones quedan pendientes?
+\end{itemize}
+
+\begin{landscape}
+\section*{Tabla 1. Actuaciones, debates y límites, 2012-2026}
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\renewcommand{\arraystretch}{1.10}
+
+\begin{longtable}{@{}>{\RaggedRight\arraybackslash}p{2.2cm}>{\RaggedRight\arraybackslash}p{4.3cm}>{\RaggedRight\arraybackslash}p{3.2cm}>{\RaggedRight\arraybackslash}p{3.9cm}>{\RaggedRight\arraybackslash}p{7.2cm}>{\RaggedRight\arraybackslash}p{3.6cm}@{}}
+\toprule
+\rowcolor{headerblue}
+\textcolor{white}{\textbf{Período}} &
+\textcolor{white}{\textbf{Actuación o debate}} &
+\textcolor{white}{\textbf{Tipo y escala}} &
+\textcolor{white}{\textbf{Objetivo}} &
+\textcolor{white}{\textbf{Evidencia y límite}} &
+\textcolor{white}{\textbf{Fuente}} \\
+\midrule
+\endfirsthead
+
+\toprule
+\rowcolor{headerblue}
+\textcolor{white}{\textbf{Período}} &
+\textcolor{white}{\textbf{Actuación o debate}} &
+\textcolor{white}{\textbf{Tipo y escala}} &
+\textcolor{white}{\textbf{Objetivo}} &
+\textcolor{white}{\textbf{Evidencia y límite}} &
+\textcolor{white}{\textbf{Fuente}} \\
+\midrule
+\endhead
+
+\midrule
+\multicolumn{6}{r}{\scriptsize\itshape Continúa en la página siguiente}\\
+\endfoot
+
+\bottomrule
+\endlastfoot
+
+\phase{Fase 1. 2014-2019: construcción del problema y presión social}
+2012-2016 & Comitato No Grandi Navi & Movimiento social / local & Detener los grandes cruceros & Campaña y protesta; no es una política pública & Milano (2018); Vianello (2016) \\
+2016-2023 & Advertencia UNESCO y Lista en Peligro & Presión internacional & Conservar el valor universal excepcional & Candidatura, ultimátum y decisiones; no sustituye la política local & Trancoso (2018); Gestri (2023) \\
+2017 & Gruppo 25 Aprile y «Venecia, mi futuro» & Movimiento social / local & Visibilizar el éxodo residencial & Campañas y datos de población; no es una medida & Milano (2018) \\
+2018-2019 & Diagnóstico del overtourism y crecimiento del alojamiento & Investigación / diagnóstico & Medir la presión & +497\,\% de plazas entre 2008 y 2019; +160\,\% de restaurantes & Bertocchi \& Visentin (2019); De Marchi \& Manente (2019) \\
+
+\phase{Fase 2. 2020-2021: ruptura COVID y primera respuesta estructural}
+2020 & Modelo de capacidad de carga turística & Herramienta académica & Fijar escenarios sostenibles & Modelo \textit{fuzzy}; no vinculante & Bertocchi et al. (2020) \\
+2020 & Políticas de protección del sitio UNESCO & Institucional / patrimonial & Proteger patrimonio e identidad & Acciones de la Superintendencia; límites de gobernanza & Trovò (2020) \\
+2021 & Prohibición de grandes cruceros en San Marco y Giudecca (1 de agosto) & Medida institucional / estatal & Sacar los grandes cruceros del centro & Prohibición legal; no regula el volumen total & López (2022); Gestri (2023) \\
+2021 & Propuesta de \textit{access fee} para excursionistas y cruceros & Debate / propuesta & Hacer contribuir a los \textit{day-trippers} & Distinción tasa turística/\textit{access fee}; aún no implementada & Tosi \& Bagarotto (2021) \\
+2021 & Modelo de competencia vivienda/Airbnb & Herramienta académica & Entender la presión sobre la vivienda & Modelo de juego evolutivo; no es política & Arbara \& D'Autilia (2021) \\
+
+\phase{Fase 3. 2022-2024: regular flujos y alojamiento}
+2022 & \textit{Short-term city} y debate sobre alquileres turísticos & Investigación / debate & Reducir la conversión de viviendas & Diagnóstico y demanda de prohibición; sin consenso & Salerno \& Russo (2022) \\
+2022 & Discurso del «turismo de calidad» pos-COVID & Debate / discurso & Reorientar el modelo & Aprobación del turismo; deseo de menos masificación & Jurgens (2022) \\
+2023 & Tourism Services Index y planificación espacial & Herramienta académica & Detectar saturación por barrios & 6.642 anuncios de Airbnb; mapa de servicios; no vinculante & Ignaccolo et al. (2023) \\
+2023-2025 & Resistencias de vivienda y realojamiento público & Social / municipal & Mantener residentes & Ocupación, autorrestauración y realojamiento & Basso et al. (2023); Bonifaci et al. (2025) \\
+2024 & \textit{Access fee} / entrada para excursionistas & Medida institucional / municipal & Hacer contribuir a los \textit{day-trippers}; presión UNESCO & Sistema de entradas; no afecta pernoctaciones; fecha no en el CSV & Standish (2026); Misirlis (2026) \\
+2024 & Empresa social Venezia Autentica & Iniciativa social & Turismo alternativo & Innovación social; alcance limitado & Boluk et al. (2024) \\
+
+\phase{Fase 4. 2025-2026: evaluación y límites}
+2025 & Efectos de los eventos culturales y capacidad de carga & Investigación & Entender \textit{crowding-in/out} & Efectos temporales; no reducen el volumen & Baldin et al. (2025); Bang \& Jang (2025) \\
+2026 & Balance de medidas y eficacia & Investigación / evaluación & Evaluar si las medidas reducen visitas & Pocas actuaciones reducen el total & Gardner et al. (2026) \\
+2026 & Derecho a la ciudad y decrecimiento turístico & Debate / normativo & Repensar la sostenibilidad & Propuesta de \textit{degrowth}; no implementada & Salerno (2026) \\
+2026 & Mapeo de políticas ambientales y regulatorias & Investigación / políticas & Comparar respuestas europeas & Venecia y Ámsterdam: tasas y límites de alquiler & Misirlis (2026) \\
+
+\end{longtable}
+\vspace{2mm}
+{\scriptsize\itshape Nota: la tabla sintetiza 19 actuaciones y debates; no es exhaustiva. Las filas de 2012-2013 se incluyen como contexto del movimiento No Grandi Navi. La fecha de publicación de cada referencia no coincide necesariamente con la fecha de la medida.}
+\end{landscape}
+
+\section*{Puntos para el comentario}
+
+\subsection*{2014-2019: la construcción del problema}
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+  \item 2014 no es una medida: es el inicio de la ventana. La primera actuación documentada es de 2016.
+  \item La presión social convierte el turismo en un conflicto urbano: No Grandi Navi y Gruppo 25 Aprile (Milano, 2018; Vianello, 2016).
+  \item La UNESCO introduce el conflicto de los cruceros y el riesgo de la Lista en Peligro (Trancoso, 2018; Gestri, 2023).
+  \item El crecimiento del alojamiento muestra la dimensión estructural: +497\,\% de plazas entre 2008 y 2019 (Bertocchi \& Visentin, 2019).
+\end{itemize}
+
+\subsection*{2020-2021: la ruptura y la primera medida vinculante}
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+  \item La COVID rompe la continuidad y abre el discurso del reinicio (Jurgens, 2022).
+  \item La prohibición de cruceros es la primera medida vinculante, pero es estatal, no municipal (López, 2022; Gestri, 2023).
+  \item El \textit{access fee} desplaza el foco de los turistas que pernoctan a los excursionistas (Tosi \& Bagarotto, 2021).
+  \item La gobernanza es multinivel: la ciudad no controla puertos, aeropuertos, carreteras ni ferrocarriles (Goodwin, 2021).
+\end{itemize}
+
+\subsection*{2022-2024: regular flujos y alojamiento}
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+  \item El debate sobre los alquileres turísticos pasa del diagnóstico a la exigencia de prohibición, sin una prohibición municipal consolidada (Salerno \& Russo, 2022).
+  \item El \textit{access fee} es municipal, se dirige a los \textit{day-trippers} y responde a la presión UNESCO; no es un tope al volumen total (Standish, 2026).
+  \item El Tourism Services Index permite diagnosticar la saturación por barrios (Ignaccolo et al., 2023).
+  \item La vivienda sigue siendo el punto débil: realojamiento público y resistencias vecinales (Basso et al., 2023; Bonifaci et al., 2025).
+\end{itemize}
+
+\subsection*{2025-2026: evaluación y límites}
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+  \item La evaluación disponible es pesimista: pocas medidas reducen de forma significativa el total de visitantes (Gardner et al., 2026).
+  \item Los eventos culturales pueden atraer o expulsar temporalmente a residentes, pero no resuelven el volumen (Baldin et al., 2025).
+  \item El debate se desplaza del número de turistas al derecho a la ciudad y al decrecimiento turístico (Salerno, 2026).
+  \item El caso es un laboratorio de gobernanza parcial, no un modelo de éxito.
+\end{itemize}
+
+\section*{Balance}
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+  \item \textbf{Lo regulado:} cruceros, excursionistas (\textit{access fee}) y algunos límites de alquiler (Misirlis, 2026).
+  \item \textbf{Lo no resuelto:} volumen total, vivienda, pérdida de residentes y coordinación multinivel (Goodwin, 2021; Salerno, 2026).
+  \item \textbf{Quién decide:} ciudad, región, Estado, UNESCO y UE; las competencias están fragmentadas (Gestri, 2023; Goodwin, 2021).
+  \item \textbf{El debate actual:} calidad frente a cantidad; derecho a la ciudad; decrecimiento (Salerno, 2026; Jurgens, 2022).
+\end{itemize}
+
+
+
+\footnotesize
+\begin{thebibliography}{99}\setlength{\itemsep}{0pt}\setlength{\parsep}{0pt}
+
+\bibitem{arbara2021} Arbara, S., \& D'Autilia, R. (2021). A population game model for the expansion of Airbnb in the city of Venice. \textit{Sustainability, 13}(7), 3829. \url{https://doi.org/10.3390/su13073829}
+
+\bibitem{baldin2025} Baldin, A., Bertocchi, D., \& Camatti, N. (2025). Crowding-in and (temporary) crowding-out in Venice. The effect of cultural events on residents. \textit{Tourism Economics, 31}(5), 984-1005. \url{https://doi.org/10.1177/13548166241233773}
+
+\bibitem{bang2025} Bang, D., \& Jang, S. S. (2025). Reframing carrying capacity: A visitor-oriented approach. \textit{Annals of Tourism Research, 115}, 104022. \url{https://doi.org/10.1016/j.annals.2025.104022}
+
+\bibitem{basso2023} Basso, M., Fava, F., \& Fregolent, L. (2023). Resisting Venice: Individual and collective housing practices to stay put in the tourist city. \textit{Journal of Cultural Geography, 40}(2), 95-117. \url{https://doi.org/10.1080/08873631.2023.2215399}
+
+\bibitem{bertocchi2020} Bertocchi, D., Camatti, N., Giove, S., \& van der Borg, J. (2020). Venice and overtourism: Simulating sustainable development scenarios through a tourism carrying capacity model. \textit{Sustainability, 12}(2), 512. \url{https://doi.org/10.3390/su12020512}
+
+\bibitem{bertocchi2022} Bertocchi, D., \& Camatti, N. (2022). Tourism in Venice: Mapping overtourism and exploring solutions. En \textit{A Research Agenda for Urban Tourism} (pp. 107-125). Edward Elgar. \url{https://doi.org/10.4337/9781789907407.00013}
+
+\bibitem{bertocchi2019} Bertocchi, D., \& Visentin, F. (2019). «The overwhelmed city»: Physical and social over-capacities of global tourism in Venice. \textit{Sustainability, 11}(24), 6937. \url{https://doi.org/10.3390/su11246937}
+
+\bibitem{boluk2024} Boluk, K., van Thiel, J. H., Hine, F., \& Paddison, B. (2024). Examining the role of tourism social enterprise Venezia Autentica in responding to overtourism and progressing the Sustainable Development Goals. En \textit{International Case Studies in Innovation and Entrepreneurship in Tourism} (pp. 73-80). Routledge. \url{https://doi.org/10.4324/9781003390817-12}
+
+\bibitem{bonifaci2025} Bonifaci, P., Donati, E., Zelbi, I., \& Copiello, S. (2025). Social re-housing in Venice. A case study on the empty dwellings of the local public housing agency. En \textit{Green Energy and Technology} (pp. 17-32). Springer. \url{https://doi.org/10.1007/978-3-031-91895-7_2}
+
+\bibitem{demarchi2019} De Marchi, D., \& Manente, M. (2019). Key themes for tourism development management: Lessons from Venice. En \textit{Overtourism: Tourism Management and Solutions} (pp. 125-134). Routledge. \url{https://doi.org/10.4324/9780429197987-9}
+
+\bibitem{gardner2026} Gardner, G. A., Robinson, D., \& Purpura, J. (2026). Over-tourism impacts and strategies: An assessment of current strategies for sustainable tourism. \textit{Proceedings of the International Conference on Tourism Research, 9}(1), 180-189. \url{https://doi.org/10.34190/ictr.9.1.4446}
+
+\bibitem{gestri2023} Gestri, M. (2023). The impact of the 1972 World Heritage Convention, and of its related monitoring mechanisms, on the sustainable management of sites: The Venice case. En \textit{Cultural Heritage, Sustainable Development and Human Rights: Towards an Integrated Approach} (pp. 155-174). Routledge.
+
+\bibitem{goodwin2021} Goodwin, H. (2021). City destinations, overtourism and governance. \textit{International Journal of Tourism Cities, 7}(4), 916-921. \url{https://doi.org/10.1108/IJTC-02-2021-0024}
+
+\bibitem{ignaccolo2023} Ignaccolo, C., Zheng, Y., \& Williams, S. (2023). Tourism morphometrics in Venice: Constructing a Tourism Services Index (TSI) to unmask the spatial interplay between tourism and urban form. \textit{Cities, 140}, 104369. \url{https://doi.org/10.1016/j.cities.2023.104369}
+
+\bibitem{jurgens2022} Jurgens, C. (2022). Post-COVID-19 tourism in Venice: Shifting away from «mass tourism» towards «quality tourism»? \textit{Berichte Geographie und Landeskunde, 95}(3), 309-324. \url{https://doi.org/10.25162/bgl-2022-0015}
+
+\bibitem{lopez2022} López, A. A. (2022). Venice without cruise ships: Hard facts or fake news? \textit{Shima, 16}(1), 256-264. \url{https://doi.org/10.21463/shima.151}
+
+\bibitem{milano2018} Milano, C. (2018). Overtourism, malestar social y turismofobia. Un debate controvertido. \textit{PASOS. Revista de Turismo y Patrimonio Cultural, 16}(3), 551-564. \url{https://doi.org/10.25145/j.pasos.2018.16.041}
+
+\bibitem{misirlis2026} Misirlis, N. (2026). Environmental and regulatory policies in Europe's most visited tourist destinations: A mapping framework. \textit{Social Sciences and Humanities Open, 14}, 103157. \url{https://doi.org/10.1016/j.ssaho.2026.103157}
+
+\bibitem{ptdu2026} Planificación Turística de Destinos Urbanos. (2026). \textit{Tema 1. Introducción. Conceptos. Modelos} [material de clase].
+
+\bibitem{russo2002} Russo, A. P. (2002). The «vicious circle» of tourism development in heritage cities. \textit{Annals of Tourism Research, 29}(1), 165-182. \url{https://doi.org/10.1016/S0160-7383(01)00029-9}
+
+\bibitem{salerno2026} Salerno, G.-M. (2026). The right to the city and the reframing of sustainability in overtouristed destinations: The case of Venice. En \textit{Overtourism in Cities and Small Islands} (pp. 23-35). Routledge. \url{https://doi.org/10.4324/9781003609940-3}
+
+\bibitem{salerno2022} Salerno, G.-M., \& Russo, A. P. (2022). Venice as a short-term city. Between global trends and local lock-ins. \textit{Journal of Sustainable Tourism, 30}(5), 1040-1059. \url{https://doi.org/10.1080/09669582.2020.1860068}
+
+\bibitem{standish2026} Standish, D. (2026). Venice: Entry tickets and other proposals. En \textit{A Research Agenda for Overtourism} (pp. 105-116). Edward Elgar. \url{https://doi.org/10.4337/9781035355341.00019}
+
+\bibitem{tosi2021} Tosi, L., \& Bagarotto, E.-M. (2021). Access fees to cultural heritage cities: A way to promote sustainable tourism? \textit{World Tax Journal, 13}(2), 283-307. \url{https://doi.org/10.59403/3ftdnbj}
+
+\bibitem{trancoso2018} Trancoso González, A. (2018). Venice: The problem of overtourism and the impact of cruises. \textit{Investigaciones Regionales, 42}, 35-51.
+
+\bibitem{trovo2020} Trovò, F. (2020). The UNESCO site «Venice and its Lagoon»: Cultural heritage protection policies. \textit{International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences, XLIV-M-1-2020}, 559-564. \url{https://doi.org/10.5194/isprs-archives-XLIV-M-1-2020-559-2020}
+
+\bibitem{vianello2016} Vianello, M. (2016). The No Grandi Navi campaign: Protests against cruise tourism in Venice. En \textit{Protest and Resistance in the Tourist City} (pp. 185-204). Routledge. \url{https://doi.org/10.4324/9781315719306-16}
+
+\end{thebibliography}
+
+\end{document}
