@@ -7,66 +7,71 @@
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
 \usepackage[spanish]{babel}
-\usepackage[margin=1.7cm]{geometry}
+\usepackage[top=2cm,bottom=1.7cm,left=1.8cm,right=1.8cm]{geometry}
 \usepackage{microtype}
 \usepackage{array}
 \usepackage{tabularx}
+\usepackage{booktabs}
+\usepackage[table]{xcolor}
 \usepackage[hidelinks]{hyperref}
 
-\setlength{\parindent}{0pt}
-\setlength{\parskip}{0.4em}
-\pagestyle{empty}
+\definecolor{griscapcalera}{gray}{0.90}
 
-\newcommand{\prop}[1]{\textbf{#1}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5em}
+\pagestyle{empty}
 
 \begin{document}
 
 \begin{center}
-  {\large\bfseries Autoevaluación del ejercicio de evaluación «El caso de Localia»}\\[0.2em]
+  {\large\bfseries Autoevaluación del ejercicio de evaluación «El caso de Localia»}\\[0.35em]
   {\small Marc Guitart y Júlia Teixidor \quad Curso 2026-27}
 \end{center}
 
-\vspace{-0.4em}
+\vspace{0.2em}
 
 \begingroup
-\scriptsize
-\renewcommand{\arraystretch}{1.08}
-\setlength{\tabcolsep}{4pt}
-\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{1.9cm}>{\raggedright\arraybackslash}p{3.9cm}>{\raggedright\arraybackslash}X@{}}
-\hline
-\textbf{Profesional} & \textbf{Propuestas incorrectas o parcialmente incorrectas} & \textbf{Justificación (¿por qué?)} \\
-\hline
-\textbf{Fabiola Méndez} & \prop{M1. Umbral de flujo por corredor} & Es una medida de gestión y redistribución de flujos (desviar hacia un eje paralelo y señalizar itinerarios), no de decrecimiento. El límite de acceso solo se activa cuando se superan los tres umbrales y es local y temporal; no reduce el volumen global de visitantes. \\
-\hline
- & \prop{M2. Tasa turística diferenciada} & El instrumento fiscal podría servir al decrecimiento, pero aquí su finalidad es corregir una diferencia y financiar la gestión de flujos, no disuadir la llegada. Además, eximir a quien pernocta incentiva la estancia y puede aumentar la demanda. \\
-\hline
- & \prop{M3. Cupos y franjas para autocares} & Organiza la llegada por franjas y puntos de bajada según la capacidad de la lanzadera; evita los picos, pero no reduce el número de autocares autorizados. Es una medida de contención temporal más propia de Torquemada. \\
-\hline
-\textbf{Cristina Torquemada} & \prop{T3. Incentivos a la estancia de dos noches} & Paquetes, entradas combinadas y mejores condiciones para grupos que pernoctan pueden generar demanda adicional y aumentar la presión acumulada. La profesora advierte de que incentivar la pernoctación no reduce el volumen de visitantes, y además choca con la moratoria de plazas si aumenta la demanda de alojamiento. \\
-\hline
- & \prop{T4. Mesa de gobernanza} & Es un instrumento de coordinación, no una medida de contención por sí mismo: la profesora señala que mesas, observatorios e indicadores no son medidas estratégicas. Debería concretarse en decisiones de techo y horarios. \\
-\hline
-\textbf{Luisa Farela} & \prop{F1. Cancelación de la promoción} (parcialmente) & Cancelar campañas y viajes de prensa es correcto, pero redirigir la web y las redes a \guillemotleft quien viaja fuera de temporada\guillemotright{} puede leerse como promoción selectiva sin finalidad disuasoria clara. \\
-\hline
- & \prop{F2. Señalización y nodos secundarios} & Es redistribución espacial y descentralización de atractivos, más propia de Torquemada. Nuevos itinerarios y nodos pueden generar demanda adicional y no constituyen desmárketing ni transformación estructural justificada. \\
-\hline
- & \prop{F4. Convenio con el litoral} & Coordinar franjas, cupos y puntos de bajada con los municipios del litoral es gestión de flujos; no deja de estimular la demanda ni transforma la estructura turística. Además, es un acuerdo voluntario. \\
-\hline
-\textbf{Concejal/a} & \prop{A1. Ordenar la llegada} & Agrupa M1, M3, T2 y F4: ordena y redistribuye la llegada, pero no reduce el número de excursionistas diurnos del litoral ni prioriza una actuación concreta. \\
-\hline
- & \prop{A2. Frenar la expansión} & La moratoria y la reconversión de VUT son coherentes, pero se acumulan con la zonificación comercial sin priorización explícita; además, la moratoria se limita a plazas hoteleras. \\
-\hline
- & \prop{A3. Pasar de la excursión a la estancia} & Contradicción interna: cancela la promoción (Farela) pero incentiva estancias de dos noches (Torquemada) y exime de la tasa a quien pernocta (M2), lo que puede estimular la demanda y no afronta el volumen de visitantes diurnos. \\
-\hline
- & \prop{A4. Gobernar con datos} & La mesa de gobernanza y el observatorio son instrumentos de información y coordinación, no actuaciones que resuelvan los tres problemas de Localia. \\
-\hline
+\footnotesize
+\renewcommand{\arraystretch}{1.16}
+\setlength{\tabcolsep}{5pt}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{4.2cm}>{\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{Propuestas incorrectas o parcialmente incorrectas} & \textbf{Justificación (¿por qué?)} \\
+\midrule
+\rowcolor{griscapcalera}
+\multicolumn{2}{@{}l}{\rule{0pt}{2.4ex}\textbf{Fabiola Méndez} \mdseries\itshape — reducir el volumen\rule[-1ex]{0pt}{0pt}} \\[0.15em]
+\textbf{M1.} Umbral de flujo por corredor & Es gestión y redistribución de flujos (desviar a un eje paralelo y señalizar itinerarios), no decrecimiento. El límite de entrada solo actúa si se superan los tres umbrales y es local y temporal; no reduce el volumen global de visitantes. \\
+\textbf{M2.} Tasa turística diferenciada & El instrumento fiscal podría servir al decrecimiento, pero aquí busca corregir una diferencia y financiar la gestión de flujos, no disuadir la llegada. Eximir a quien pernocta incentiva la estancia y puede aumentar la demanda. \\
+\textbf{M3.} Cupos y franjas para autocares & Organiza la llegada por franjas y puntos de bajada según la capacidad de la lanzadera; evita los picos, pero no reduce el número de autocares autorizados. Es contención temporal, más propia de Torquemada. \\
+\addlinespace[2pt]
+\rowcolor{griscapcalera}
+\multicolumn{2}{@{}l}{\rule{0pt}{2.4ex}\textbf{Cristina Torquemada} \mdseries\itshape — no crecer\rule[-1ex]{0pt}{0pt}} \\[0.15em]
+\textbf{T3.} Incentivos a la estancia de dos noches & Paquetes, entradas combinadas y mejores condiciones para grupos que pernoctan pueden generar demanda adicional y más presión acumulada. La pernoctación no reduce el volumen de visitantes y, si aumenta la demanda de alojamiento, choca con la moratoria de plazas. \\
+\textbf{T4.} Mesa de gobernanza & Es un instrumento de coordinación, no una medida de contención: la profesora señala que mesas, observatorios e indicadores no son medidas estratégicas. Debería concretarse en decisiones de techo y horarios. \\
+\addlinespace[2pt]
+\rowcolor{griscapcalera}
+\multicolumn{2}{@{}l}{\rule{0pt}{2.4ex}\textbf{Luisa Farela} \mdseries\itshape — dejar de promocionar y desincentivar\rule[-1ex]{0pt}{0pt}} \\[0.15em]
+\textbf{F1.} Cancelación de la promoción \textit{(parcialmente)} & Cancelar campañas y viajes de prensa es correcto, pero redirigir la web y las redes a \guillemotleft quien viaja fuera de temporada\guillemotright{} puede leerse como promoción selectiva sin finalidad disuasoria clara. \\
+\textbf{F2.} Señalización y nodos secundarios & Es redistribución espacial y descentralización de atractivos, más propia de Torquemada. Nuevos itinerarios y nodos pueden generar demanda adicional y no son desmárketing ni transformación estructural justificada. \\
+\textbf{F4.} Convenio con el litoral & Coordinar franjas, cupos y puntos de bajada con los municipios del litoral es gestión de flujos; no deja de estimular la demanda ni transforma la estructura turística. Además, es un acuerdo voluntario. \\
+\addlinespace[2pt]
+\rowcolor{griscapcalera}
+\multicolumn{2}{@{}l}{\rule{0pt}{2.4ex}\textbf{Concejal/a de turismo}\rule[-1ex]{0pt}{0pt}} \\[0.15em]
+\textbf{A1.} Ordenar la llegada & Agrupa M1, M3, T2 y F4: ordena y redistribuye la llegada, pero no reduce el número de excursionistas diurnos del litoral ni prioriza una actuación concreta. \\
+\textbf{A2.} Frenar la expansión & La moratoria y la reconversión de VUT son coherentes, pero se acumulan con la zonificación comercial sin priorización explícita; además, la moratoria se limita a plazas hoteleras. \\
+\textbf{A3.} Pasar de la excursión a la estancia & Contradicción interna: cancela la promoción (Farela), incentiva estancias de dos noches (Torquemada) y exime de la tasa a quien pernocta (M2). Puede estimular la demanda y no afronta el volumen de visitantes diurnos. \\
+\textbf{A4.} Gobernar con datos & La mesa de gobernanza y el observatorio son instrumentos de información y coordinación, no actuaciones que resuelvan los tres problemas de Localia. \\
+\bottomrule
 \end{tabularx}
 \endgroup
 
-\vspace{0.3em}
+\vspace{0.4em}
 
 \textbf{Reflexión global.} El trabajo demuestra asimilación de contenidos, manejo de la literatura y capacidad de relacionar propuestas con los casos de clase, pero la principal dificultad ha sido diferenciar los tres posicionamientos estratégicos. Las propuestas plenamente coherentes son M4, T1, T2 y F3. En Méndez confundimos decrecimiento con gestión de flujos y con fiscalidad recaudatoria; en Torquemada, los incentivos a la estancia y la mesa de gobernanza no contienen el crecimiento; en Farela, F2 y F4 son redistribución y gestión más que desmárketing. La propuesta del concejal no selecciona y prioriza cuatro actuaciones, sino que agrupa casi todas las propuestas de las expertas en cuatro líneas, con contradicciones como A3, y apenas responde al problema del excursionismo diurno del litoral.
 
-\textbf{Calificación global: 6,5/10.} Valoro el trabajo en 6,5 porque la estructura, la fundamentación en la literatura y las cuatro propuestas correctas son sólidas, mientras que los errores conceptuales en la distinción de los tres posicionamientos, la falta de priorización del concejal y las contradicciones señaladas afectan al núcleo del ejercicio.
+\vspace{0.2em}
+
+\noindent\colorbox{griscapcalera}{\parbox{\dimexpr\textwidth-2\fboxsep}{%
+\textbf{Calificación global: 6,5/10.} Valoro el trabajo en 6,5 porque la estructura, la fundamentación en la literatura y las cuatro propuestas correctas son sólidas, mientras que los errores conceptuales en la distinción de los tres posicionamientos, la falta de priorización del concejal y las contradicciones señaladas afectan al núcleo del ejercicio.}}
 
 \end{document}
